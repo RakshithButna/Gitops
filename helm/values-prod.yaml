@@ -1,0 +1,21 @@
+replicaCount: 3
+
+ingress:
+  host: "gitops.example.com"
+
+env:
+  NODE_ENV: production
+  APP_VERSION: "1.0.0"
+
+resources:
+  requests:
+    cpu: "200m"
+    memory: "256Mi"
+  limits:
+    cpu: "1000m"
+    memory: "512Mi"
+
+autoscaling:
+  enabled: true
+  minReplicas: 3
+  maxReplicas: 10

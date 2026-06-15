@@ -1,0 +1,13 @@
+replicaCount: 2
+
+ingress:
+  host: "gitops-staging.example.com"
+
+env:
+  NODE_ENV: staging
+  APP_VERSION: "1.0.0"
+
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 4
